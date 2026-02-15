@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Barcodeproject.Views.MapView"
+             Title="MapView"
+             xmlns:maps="http://schemas.microsoft.com/dotnet/2021/maui/maps">
+    <Grid RowDefinitions="*,auto">
+    <maps:Map x:Name="MyMap" 
+              IsShowingUser="True" 
+          IsScrollEnabled="True"
+          IsZoomEnabled="True"
+              />
+        <Grid Grid.Row="1" ColumnDefinitions="0.7*,0.7*">
+        <Button  Text="Clock In" HeightRequest="50" WidthRequest="100" ></Button>
+        <Button  Grid.Column="1" Text="Clock Out" HeightRequest="50" WidthRequest="100" ></Button>
+        </Grid>
+    </Grid>
+</ContentPage>

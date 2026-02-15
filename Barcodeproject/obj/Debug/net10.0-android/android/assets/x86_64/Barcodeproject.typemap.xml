@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Barcodeproject" mvid="cc94b50d9998499e8ae273f48234be41">
+  <java-to-managed>
+    <entry java-name="crc64a98f2fcf3e2a105a/MainActivity" managed-name="Barcodeproject.MainActivity, Barcodeproject" managed-type-token-id="33554444" />
+    <entry java-name="crc64a98f2fcf3e2a105a/MainApplication" managed-name="Barcodeproject.MainApplication, Barcodeproject" managed-type-token-id="33554445" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64a98f2fcf3e2a105a/MainActivity" managed-name="Barcodeproject.MainActivity, Barcodeproject" managed-type-token-id="33554444" />
+    <entry java-name="crc64a98f2fcf3e2a105a/MainApplication" managed-name="Barcodeproject.MainApplication, Barcodeproject" managed-type-token-id="33554445" />
+  </managed-to-java>
+</api>

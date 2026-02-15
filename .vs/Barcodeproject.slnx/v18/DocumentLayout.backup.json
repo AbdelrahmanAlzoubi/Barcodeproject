@@ -1,0 +1,354 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\views\\mapview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\views\\mapview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\views\\mapview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\views\\mapview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Abdelrahman\\AppData\\Local\\Temp\\.vsdbgsrc\\b711011380b02a3261145fd3187dea17fba9a8009f66b8179e4d46e4d2ad671f\\AndroidRuntimeInternal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\services\\locationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\services\\locationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\viewmodels\\mapviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\viewmodels\\mapviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\platforms\\android\\androidmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\platforms\\android\\androidmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\views\\scanpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\views\\scanpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\views\\scanpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\views\\scanpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|d:\\learning\\mauitrainingplan\\barcodescannerfeature\\barcodeproject\\barcodeproject\\barcodeproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BF49C88D-73E4-BC2D-68D5-313F5275613B}|Barcodeproject\\Barcodeproject.csproj|solutionrelative:barcodeproject\\barcodeproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\obj\\Debug\\net10.0-android\\AndroidManifest.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Barcodeproject\\obj\\Debug\\net10.0-android\\AndroidManifest.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\36.1.2\\tools\\Xamarin.Android.Common.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MapView.xaml",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Views\\MapView.xaml",
+              "RelativeDocumentMoniker": "Barcodeproject\\Views\\MapView.xaml",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Views\\MapView.xaml",
+              "RelativeToolTip": "Barcodeproject\\Views\\MapView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T09:37:58.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MapView.xaml.cs",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Views\\MapView.xaml.cs",
+              "RelativeDocumentMoniker": "Barcodeproject\\Views\\MapView.xaml.cs",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Views\\MapView.xaml.cs",
+              "RelativeToolTip": "Barcodeproject\\Views\\MapView.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAiwCYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T09:38:26.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Barcodeproject\\MainPage.xaml.cs",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\MainPage.xaml.cs",
+              "RelativeToolTip": "Barcodeproject\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwCEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T12:29:48.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "Barcodeproject\\MauiProgram.cs",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\MauiProgram.cs",
+              "RelativeToolTip": "Barcodeproject\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T13:14:58.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\AppShell.xaml",
+              "RelativeDocumentMoniker": "Barcodeproject\\AppShell.xaml",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\AppShell.xaml",
+              "RelativeToolTip": "Barcodeproject\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:53:42.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "Barcodeproject\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "Barcodeproject\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T09:34:44.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AndroidRuntimeInternal.cs",
+              "DocumentMoniker": "C:\\Users\\Abdelrahman\\AppData\\Local\\Temp\\.vsdbgsrc\\b711011380b02a3261145fd3187dea17fba9a8009f66b8179e4d46e4d2ad671f\\AndroidRuntimeInternal.cs",
+              "ToolTip": "C:\\Users\\Abdelrahman\\AppData\\Local\\Temp\\.vsdbgsrc\\b711011380b02a3261145fd3187dea17fba9a8009f66b8179e4d46e4d2ad671f\\AndroidRuntimeInternal.cs [Read Only]",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwCEAAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:02:54.12Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "Barcodeproject\\Platforms\\Android\\AndroidManifest.xml",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "Barcodeproject\\Platforms\\Android\\AndroidManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-02-05T12:26:11.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LocationService.cs",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Services\\LocationService.cs",
+              "RelativeDocumentMoniker": "Barcodeproject\\Services\\LocationService.cs",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Services\\LocationService.cs",
+              "RelativeToolTip": "Barcodeproject\\Services\\LocationService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T13:46:31.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MapViewmodel.cs",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\ViewModels\\MapViewmodel.cs",
+              "RelativeDocumentMoniker": "Barcodeproject\\ViewModels\\MapViewmodel.cs",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\ViewModels\\MapViewmodel.cs",
+              "RelativeToolTip": "Barcodeproject\\ViewModels\\MapViewmodel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAD4vyMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T09:36:37.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ScanPage.xaml.cs",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Views\\ScanPage.xaml.cs",
+              "RelativeDocumentMoniker": "Barcodeproject\\Views\\ScanPage.xaml.cs",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Views\\ScanPage.xaml.cs",
+              "RelativeToolTip": "Barcodeproject\\Views\\ScanPage.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwCYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T10:46:55.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainApplication.cs",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Platforms\\Android\\MainApplication.cs",
+              "RelativeDocumentMoniker": "Barcodeproject\\Platforms\\Android\\MainApplication.cs",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Platforms\\Android\\MainApplication.cs",
+              "RelativeToolTip": "Barcodeproject\\Platforms\\Android\\MainApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:26:10.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "Barcodeproject\\AppShell.xaml.cs",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\AppShell.xaml.cs",
+              "RelativeToolTip": "Barcodeproject\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T12:30:23.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\App.xaml",
+              "RelativeDocumentMoniker": "Barcodeproject\\App.xaml",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\App.xaml",
+              "RelativeToolTip": "Barcodeproject\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:53:40.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainActivity.cs",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Platforms\\Android\\MainActivity.cs",
+              "RelativeDocumentMoniker": "Barcodeproject\\Platforms\\Android\\MainActivity.cs",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Platforms\\Android\\MainActivity.cs",
+              "RelativeToolTip": "Barcodeproject\\Platforms\\Android\\MainActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:26:09.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Barcodeproject\\MainPage.xaml",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\MainPage.xaml",
+              "RelativeToolTip": "Barcodeproject\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T12:35:45.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ScanPage.xaml",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Views\\ScanPage.xaml",
+              "RelativeDocumentMoniker": "Barcodeproject\\Views\\ScanPage.xaml",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Views\\ScanPage.xaml",
+              "RelativeToolTip": "Barcodeproject\\Views\\ScanPage.xaml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T10:46:57.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Barcodeproject.csproj",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Barcodeproject.csproj",
+              "RelativeDocumentMoniker": "Barcodeproject\\Barcodeproject.csproj",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\Barcodeproject.csproj",
+              "RelativeToolTip": "Barcodeproject\\Barcodeproject.csproj",
+              "ViewState": "AgIAACkAAAAAAAAAAAAvwDsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-04T12:39:08.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\obj\\Debug\\net10.0-android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "Barcodeproject\\obj\\Debug\\net10.0-android\\AndroidManifest.xml",
+              "ToolTip": "D:\\Learning\\MauiTrainingPlan\\Barcodescannerfeature\\Barcodeproject\\Barcodeproject\\obj\\Debug\\net10.0-android\\AndroidManifest.xml",
+              "RelativeToolTip": "Barcodeproject\\obj\\Debug\\net10.0-android\\AndroidManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-02-04T12:32:04.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Xamarin.Android.Common.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\36.1.2\\tools\\Xamarin.Android.Common.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\36.1.2\\tools\\Xamarin.Android.Common.targets",
+              "ViewState": "AgIAAMQDAAAAAAAAAAAwwNUDAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-02-04T12:38:09.712Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

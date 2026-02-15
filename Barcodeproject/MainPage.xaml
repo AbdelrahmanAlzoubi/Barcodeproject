@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Barcodeproject.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+
+            <Label Text="Inventory Scanned:" 
+           FontSize="20" 
+           FontAttributes="Bold"/>
+
+            <CollectionView x:Name="BarcodeCollectionView">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame Margin="0,5" Padding="10" BackgroundColor="#F0F0F0">
+                            <Label Text="{Binding .}" FontSize="16" TextColor="Black"/>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+            <Button Text="Scan New Items" 
+            Clicked="OnScanButtonClicked"/>
+            <Button Text="Check In View"
+                    Clicked="OnMapButtonClicked"></Button>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
